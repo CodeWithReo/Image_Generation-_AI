@@ -2,9 +2,9 @@ import streamlit as st
 from huggingface_hub import InferenceClient
 from PIL import Image
 import datetime
+import os
 
-
-client=InferenceClient(token="os.genenv(HF_TOKEN)")
+client=InferenceClient(token="os.getenv(HF_TOKEN))
 MODELS="stabilityai/stable-diffusion-xl-base-1.0"
 # define page title
 st.set_page_config(page_title="Image Generator")
